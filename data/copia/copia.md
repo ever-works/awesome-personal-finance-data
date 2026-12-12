@@ -1,6 +1,6 @@
 ## Pricing
 
-Freemium. The free plan includes the full zero-based budget sheet, manual accounts, CSV import, and recurring bill detection, with no card required. Paid is $4.99/month billed yearly ($59/year) or $6.99 month to month, and adds bank sync, receipt scanning, and Mina, Copia's AI assistant.
+Freemium. The free plan includes the full zero-based budget sheet, manual accounts, CSV import, and recurring bill detection, with no card required. Paid is $4.99/month billed yearly ($59.88/year) or $6.99 month to month, and adds bank sync, receipt scanning, and Mina, Copia's AI assistant.
 
 ## Features
 
