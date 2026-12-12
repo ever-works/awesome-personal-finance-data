@@ -1,0 +1,13 @@
+name: "Copia"
+description: "Copia is a zero-based budgeting app with bank sync, AI categorization, receipt scanning, and bill tracking, in English and Spanish. Freemium: the free plan includes the full budget sheet, manual accounts, and CSV import; bank sync is from $4.99/month."
+source_url: "https://copiacash.com"
+category: "Budgeting Apps"
+tags:
+  - "freemium"
+  - "budgeting"
+  - "zero-based-budgeting"
+  - "bank-sync"
+  - "expense-tracking"
+icon_url: "https://copiacash.com/android-chrome-512x512.png"
+markdown: "## Pricing\n\nFreemium. The free plan includes the full zero-based budget sheet, manual accounts, CSV import, and recurring bill detection, with no card required. Paid is $4.99/month billed yearly ($59.88/year) or $6.99 month to month, and adds bank sync, receipt scanning, and Mina, Copia's AI assistant.\n\n## Features\n\n- Zero-based budget sheet.\n- Bank sync, with transactions categorized by AI.\n- Finds bills and subscriptions, and shows how much is safe to spend before payday.\n- Receipt scanning to split a receipt across categories.\n- Debt payoff planning and savings goals.\n- English and Spanish.\n- A hosted MCP server connects Copia to Claude, ChatGPT, or Cursor (paid plan, OAuth).\n\nWeb app that works in any mobile browser.\n\n## Links\n\n- Website: <https://copiacash.com>\n- Pricing: <https://copiacash.com/pricing>\n- MCP server: <https://github.com/copiacash/copia-mcp>\n"
+updated_at: "2026-12-11 12:00"
