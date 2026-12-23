@@ -17,5 +17,5 @@ Free with ads. Pro is optional: subscription, one-time lifetime purchase or a 24
 ## Links
 
 - Website: <https://z-ax.com/expensetracker/>
-- Google Play: <https://play.google.com/store/apps/details?id=com.play3rs.expensetracker&utm_source=github&utm_medium=awesome-list&utm_campaign=ever-works-personal-finance>
+- Google Play: <https://play.google.com/store/apps/details?id=com.play3rs.expensetracker>
 - App Store: <https://apps.apple.com/app/id6802866030>
