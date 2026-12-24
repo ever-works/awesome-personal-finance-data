@@ -1,0 +1,12 @@
+name: "PriceInfo Wallet"
+description: "PriceInfo Wallet lets Android and iOS users scan receipts, tag purchases and review confirmed spending separately for each currency. Receipt recognition runs on the device. Free, with no account required."
+source_url: "https://priceinfo.eu/wallet"
+category: "Expense Trackers"
+tags:
+  - "free"
+  - "expense-tracking"
+  - "multi-currency"
+  - "mobile"
+icon_url: "https://play-lh.googleusercontent.com/_Xo5gLlDnl23tl8pNL69_bHBpjMKy_e43IK_bWWyXjBkHHb95ytUeMklm2sYHk_MJZjJU7qic--8YQ0H3oAuWg=s0-br30"
+markdown: "## Overview\n\nPriceInfo Wallet is a free receipt and expense tracker for Android and iOS. Photograph a receipt or import a saved image, check the amount and tag the purchase. For example, tag a train ticket and a hotel bill with the same trip name to find both receipts when filing an expense report.\n\n## Features\n\n- Search by store, item, date, category or tag and open the original receipt.\n- Review confirmed spending by period, store, category or tag. Each currency has its own total.\n- Keep receipt images and spending history encrypted on the device without creating an account.\n- Save loyalty card barcodes for checkout. Optional online price searches send the product code or search text to PriceInfo.\n\n## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://priceinfo.eu/wallet>\n- Google Play: <https://play.google.com/store/apps/details?id=eu.priceinfo.mobile>\n- App Store: <https://apps.apple.com/app/priceinfo-wallet/id6808257593>\n"
+updated_at: "2026-12-23 17:22"
