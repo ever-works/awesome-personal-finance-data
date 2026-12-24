@@ -5,16 +5,16 @@ Loan Calculator: Amortize is an Android app for people paying off a mortgage, a 
 ## Features
 
 - Monthly payment, total interest and month-by-month amortization schedule
-- Extra payments and lump sums, with the months and interest saved
-- Payoff time at the payment you choose, and the payment needed to be debt free by a date
-- Refinance comparison with the break-even month
+- Extra monthly payments, with the months and interest saved; yearly and one-off lump sums with Pro
+- The payment needed to be debt free by a chosen year; payoff time from a payment you choose with Pro
+- Refinance comparison with the break-even month (Pro)
 - Affordability: how much you can borrow for a given payment
-- Side-by-side loan comparison and saved loans
-- Export of the schedule as CSV or PDF
+- Side-by-side comparison of two offers and three saved loans, more with Pro
+- Export of the schedule as CSV or PDF (Pro)
 
 ## Pricing
 
-Free with ads. Pro is optional (subscription or one-time purchase), prices shown in the app before you confirm.
+Free with ads. Pro is optional, sold weekly, monthly or once for life, with prices shown in the app before you confirm.
 
 ## Links
 
