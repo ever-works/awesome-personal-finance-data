@@ -78,3 +78,7 @@
   name: "Zero-Based Budgeting"
 - id: ramsey
   name: "Ramsey"
+- id: loan-calculator
+  name: "Loan Calculator"
+- id: debt-payoff
+  name: "Debt Payoff"
