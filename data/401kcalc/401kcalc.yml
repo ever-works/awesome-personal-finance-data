@@ -1,0 +1,10 @@
+name: "401kCalc"
+description: "401kCalc is a free set of 401(k) calculators for US employees. The main one projects the balance at retirement from age, salary, contributions and employer match, in today's dollars. The numbers stay in the browser."
+source_url: "https://401kcalc.net/"
+category: "Net-Worth & Investment Tracking"
+tags:
+  - "free"
+  - "retirement-planning"
+icon_url: "https://icons.duckduckgo.com/ip3/401kcalc.net.ico"
+markdown: "## Overview\n\n401kCalc projects a 401(k) balance and a monthly income at retirement from age, balance, salary, contribution, employer match, fees and inflation. Separate calculators cover contribution limits, employer match, loans, withdrawals, 72(t) payments, growth and solo 401(k) plans. Each page lists its assumptions. The results are estimates, not financial advice.\n\nIt is built by Copperfold Studio and is not affiliated with the IRS or any plan provider. The numbers you type are not sent to the site.\n\n## Pricing\n\nFree, supported by advertising. No account needed.\n\n## Links\n\n- Website: <https://401kcalc.net/>\n- About: <https://401kcalc.net/about/>\n"
+updated_at: "2026-12-25 08:10"
