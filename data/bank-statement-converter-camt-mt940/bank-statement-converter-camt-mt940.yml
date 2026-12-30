@@ -1,0 +1,11 @@
+name: "Bank Statement Converter (CAMT.053, MT940)"
+description: "Browser converter that turns CAMT.053 and MT940 bank statements into CSV, Excel, OFX or QIF for Beancount, GnuCash and similar programs. One file at a time is free, €19 once for batches."
+source_url: "https://bankdatei.pitufo-holdings.de/en/camt-mt940-to-ofx-qif/"
+category: "Plain-Text Accounting"
+tags:
+  - "freemium"
+  - "plain-text"
+  - "double-entry"
+icon_url: "https://bankdatei.pitufo-holdings.de/zeichen.svg"
+markdown: "## Overview\n\nA web converter for European bank statement files. It turns CAMT.053 and MT940 into CSV, Excel, OFX or QIF, so that personal finance programs without support for these formats can import them. The files are read in the browser and are not uploaded.\n\n## Features\n\n- Input: CAMT.053 (XML) and MT940 (.sta)\n- Output: CSV, Excel, OFX 1.0.2, OFX 2.1.1 and QIF\n- Checks that opening balance plus transactions equals the closing balance\n- Tested in December 2026 with invented data in Beancount 3.2.3, Actual Budget 26.12.0, GnuCash 5.18, HomeBank 5.10.4 and KMyMoney 5.2\n- Known limits: Actual Budget rejects the QIF file, use OFX or CSV there; Beancount's example OFX importer can stop at umlauts in OFX 1.0.2, use OFX 2.1.1 or CSV there\n\n## Pricing\n\nOne file at a time is free, without sign-up. Saving several files together needs a one-time key for €19 plus tax. Not open source.\n\n## Links\n\n- OFX and QIF: <https://bankdatei.pitufo-holdings.de/en/camt-mt940-to-ofx-qif/>\n- CSV and Excel: <https://bankdatei.pitufo-holdings.de/en/camt-mt940-to-excel/>\n"
+updated_at: "2026-12-30 04:01"
