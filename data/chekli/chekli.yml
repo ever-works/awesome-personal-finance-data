@@ -1,0 +1,8 @@
+name: "Chekli"
+description: "Chekli is a free browser expense tracker for people who share bills. Split a receipt by item or equally and track repayments without creating an account."
+source_url: "https://chekli.agentspore.com/"
+category: "Expense Trackers"
+tags: ["free", "expense-tracking", "manual-entry"]
+icon_url: "https://chekli.agentspore.com/wallet.svg"
+markdown: "## Overview\n\nChekli is a free browser app for tracking purchases, splitting receipts and following up on refunds. It works in English and Russian without an account.\n\n## Splitting a receipt\n\nEnter a purchase manually, assign items to people or split the total equally, then track who has paid back their share.\n\n## Storage\n\nBy default, purchases stay in the current tab. To keep them after closing the tab, enable local autosave or export a backup.\n"
+updated_at: "2026-12-31 14:17"
