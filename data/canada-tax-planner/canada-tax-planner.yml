@@ -1,0 +1,10 @@
+name: "Canada Tax Planner"
+description: "Canada Tax Planner is a free web calculator for Canadian income tax and take-home pay in all 13 provinces and territories. It also projects TFSA, RRSP, FHSA and RESP savings."
+source_url: "https://canadataxplanner.com/"
+category: "Net-Worth & Investment Tracking"
+tags:
+  - "free"
+  - "retirement-planning"
+icon_url: "https://canadataxplanner.com/apple-icon.png"
+markdown: "## Overview\n\nCanada Tax Planner estimates Canadian income tax and take-home pay for all 13 provinces and territories. Registered-account tools project TFSA, RRSP, FHSA and RESP balances and compare an RRSP with a TFSA. Rates come from the CRA T4127 payroll formulas and, for Quebec, from Revenu Québec. The results are estimates, not tax advice.\n\nIt is an independent site and is not affiliated with the CRA. Calculations run in the browser.\n\n## Features\n\n- Federal and provincial tax, CPP and EI, with a line-by-line breakdown\n- TFSA, RRSP, FHSA and RESP projections with an adjustable return rate\n- RRSP and TFSA comparison\n- Benefit estimates, including the Canada Child Benefit\n- Interface in 9 languages\n\n## Pricing\n\nFree. An account is optional. Paid plans are planned but have not started.\n\n## Links\n\n- Website: <https://canadataxplanner.com/>\n- Method and sources: <https://canadataxplanner.com/methodology>\n"
+updated_at: "2027-01-02 11:31"
